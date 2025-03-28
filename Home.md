@@ -16,3 +16,4 @@ The amount of memory an algorithm uses to perform an operation.
 
 ## Data Structure and Algorithm & Abstract Data Types
 
+* [Arrayc](https://github.com/SergeantMahdi/Data_Structure_CPP/wiki/Array)
