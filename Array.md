@@ -13,7 +13,7 @@ Static arrays has a fixed size which means you have to specify the number of ele
 ### What Are The Disadvantages Of Using Static Array:
 * The size of array must be specified at complie time.
 
-`
+```C++
 
 int main() {
 	int array[5] = { 1,2,3,4,5 };
@@ -23,7 +23,7 @@ int main() {
 	}
 } 
 
-`
+```
 
 ## What's Dynamic Array?
 Dynamic array is a data structure allows us to add and remove data into an array without having a fixed size.
@@ -35,7 +35,7 @@ A good example of this data structure is **Vector**. You want to use Dynamic arr
 ### What Are The Disadvantages Of Using Dynamic Array:
 * It's slower than static array due to heap allocation.
 
-`
+```C++
 int main() {
 	std::vector<int> dynamicArray;
 
@@ -47,7 +47,7 @@ int main() {
 
 } 
 
-`
+```
 
 ## My Custom Vector Class
 
