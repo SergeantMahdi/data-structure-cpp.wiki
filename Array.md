@@ -17,6 +17,7 @@ Static arrays has a fixed size which means you have to specify the number of ele
 
 int main() {
 	int array[5] = { 1,2,3,4,5 };
+// Or you can use std::array<type, size> which gives you more helpful methods
 
 	for (int i = 0; i < 5; i++) {
 		std::cout << "[" << &array[i] << "]: " << array[i] << std::endl;
