@@ -16,8 +16,12 @@ Static arrays has a fixed size which means you have to specify the number of ele
 ```C++
 
 int main() {
-	int array[5] = { 1,2,3,4,5 };
-// Or you can use std::array<type, size> which gives you more helpful methods
+	int array[5];
+        // Or you can use std::array<type, size> which gives you more helpful methods
+
+        for (int i = 0; i < 5; i++) {
+                array[i] = i + 1;
+        }
 
 	for (int i = 0; i < 5; i++) {
 		std::cout << "[" << &array[i] << "]: " << array[i] << std::endl;
@@ -44,6 +48,10 @@ int main() {
 
 	for (int i = 0; i < amountOfData; i++) {
 		dynamicArray.push_back(i);
+	}
+
+       	for (int i = 0; i < amountOfData; i++) {
+		std::cout << "[" << &dynamicArray[i] << "]: " << dynamicArray[i] << std::endl;
 	}
 
 } 
