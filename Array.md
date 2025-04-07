@@ -59,6 +59,9 @@ int main() {
 } 
 
 ```
+[!TIP]
+> std::array<Type, Size> is a static array
+> std::vector<Type> is a dynamic array
 
 ## My Custom Vector Class
 
