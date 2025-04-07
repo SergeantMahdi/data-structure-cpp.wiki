@@ -60,9 +60,9 @@ int main() {
 
 ```
 >[!TIP]
-> ```cpp std::array<Type, Size> ``` is a static array
+> ``` std::array<Type, Size> ``` is a static array
 >
-> ```cpp std::vector<Type> ``` is a dynamic array
+> ``` std::vector<Type> ``` is a dynamic array
 
 ## My Custom Vector Class
 
