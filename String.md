@@ -3,6 +3,10 @@ String is an [Array](https://github.com/SergeantMahdi/Data_Structure_CPP/wiki/Ar
 
 ```CPP
 
-```
+	const char* string = "Hello World!";
 
-## What's the Difference Between `const char* ` and `std::string`?
+	std::string string = "Hello World!";
+
+	char arrayOfCharacters[] = "Hello World!";
+
+```
