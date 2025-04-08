@@ -12,3 +12,6 @@ String is an [Array](https://github.com/SergeantMahdi/Data_Structure_CPP/wiki/Ar
 	char arrayOfCharacters[] = "Hello World!";
 
 ```
+
+## My Custom String Class
+[My Custom String Class](https://github.com/SergeantMahdi/Data_Structure_CPP/blob/main/DataStructure/source/String/String.h)
