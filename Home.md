@@ -15,6 +15,6 @@ The amount of memory an algorithm uses to perform an operation.
 [What's Time Complexity and Big O notation (YouTube)](https://youtu.be/zUUkiEllHG0?si=-O2kIVCLBL7rKMl-)
 
 ## Data Structure and Algorithm & Abstract Data Types
-
+---
 | [Array](https://github.com/SergeantMahdi/Data_Structure_CPP/wiki/Array) | &nbsp; &nbsp; &nbsp; &nbsp; | [String](https://github.com/SergeantMahdi/Data_Structure_CPP/wiki/String) |
-
+---
