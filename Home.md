@@ -12,7 +12,7 @@ It describes how the runtime of an algorithm grows as the input size increases
 ### Space Complexity:
 The amount of memory an algorithm uses to perform an operation.
 
-[What's Time Complexity and Big O notation (Youtube)](https://youtu.be/zUUkiEllHG0?si=-O2kIVCLBL7rKMl-)
+[What's Time Complexity and Big O notation (YouTube)](https://youtu.be/zUUkiEllHG0?si=-O2kIVCLBL7rKMl-)
 
 ## Data Structure and Algorithm & Abstract Data Types
 
