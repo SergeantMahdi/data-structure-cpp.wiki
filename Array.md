@@ -36,6 +36,8 @@ int main() {
 Dynamic array is a data structure allows us to add and remove data into an array without having a fixed size.
 A good example of this data structure is **Vector**. You want to use Dynamic array usually when you don't know how many the added values would be.
 
+![Dynamic array](https://raw.githubusercontent.com/SergeantMahdi/Data_Structure_CPP/e7a43cda791410ef829c69265b3ece4b261570ca/media/array/DynamicArray.svg)
+
 ### What Are The Advantages Of Using Dynamic Array:
 * You don't need to specify the number of elements.
 
