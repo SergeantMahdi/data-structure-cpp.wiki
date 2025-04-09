@@ -3,7 +3,7 @@
 array is a collection of values with the similar type in a contiguous memory location.
 there are two types of array: dynamic and static.
 
-![Array Example](https://www.programiz.com/sites/tutorial2program/files/cpp-array-initialization_0.png)
+![Array Example](https://raw.githubusercontent.com/SergeantMahdi/Data_Structure_CPP/cc3eafc2ddb6fa62c2c8f4de2f607fdcf237496a/media/array/Array.svg)
 
 ## What's Static Array?
 Static arrays has a fixed size which means you have to specify the number of elements at compile time and once you set the size of the array, it can't be changed.
