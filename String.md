@@ -1,7 +1,7 @@
 # What's String?
 String is an [Array](https://github.com/SergeantMahdi/Data_Structure_CPP/wiki/Array) of characters.
 
->[!NOTE] 
+>[!IMPORTANT] 
 > at the end of array you must add `'\0'` which represents the end of string.
 
 ```CPP
@@ -37,11 +37,10 @@ There are different ways to make a string in C++
 ASCII stands for (**American Standard Code for Information Interchange**), is set of numeric codes that computers use to represent English characters and some special symbols.
 
 ```CPP
-int main() {
+
 	char string[] = { char(72), char(101), char(108), char(108), char(111),'\0'};
 
 	std::cout << string << std::endl; //Hello
-}
 
 ```
 In this website, DEC (Decimal number) stands for ASCII code of each character.
