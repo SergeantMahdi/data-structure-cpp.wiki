@@ -34,3 +34,8 @@ When you add new data to a linked list, you're creating a new node and linking i
 
 You can see how to code this process in [My Custom Linked List Class](https://github.com/SergeantMahdi/Data_Structure_CPP/blob/main/DataStructure/source/LinkedList/List.h)
 
+
+My Custom Doubly Linked List Class
+This file you'll see how to code doubly linked list:
+
+[My Custom Linked List Class](https://github.com/SergeantMahdi/Data_Structure_CPP/blob/main/DataStructure/source/LinkedList/List.h)
