@@ -21,6 +21,8 @@ There are two types of nodes:
 > Address of the next node <br/>
 > address of the previous node
 
+[See My Custom Node Structure](https://github.com/SergeantMahdi/Data_Structure_CPP/tree/main/DataStructure/source/Node)
+
 ![Singly Node](https://raw.githubusercontent.com/SergeantMahdi/Data_Structure_CPP/7244791065b2e61c4fb19bd8002e4a7be643f85b/media/linkedlist/Node.svg)
 
 ## Adding a New Data Into Linked List:
